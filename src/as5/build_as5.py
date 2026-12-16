@@ -16,8 +16,10 @@ TOPICS = [
      "writing, diary, ice, inside, blanket, stay, believe, terrible, missed, used to, forgot, want, tonight"),
     ("Unit 2 · Read a diary entry", "diary-box", "u2-diary-box", "Daniel's Diary — Box Words",
      "atlas, borrow, cassette player, diary, encyclopaedia, freezing, hot water bottle, office, phone box, remember"),
-    ("Страница 28 · Vocabulary", "vocabulary-p28", "p28-vocab", "Vocabulary — p. 28",
-     "at first, feeling, opinion, event, late, extra, steal, awesome, shout, horrible, match, strategy, memorise, memory, label, stick, record, repeat, definition"),
+    ("Страница 28 · Vocabulary", "vocabulary-p28-1", "p28-vocab-1", "Vocabulary — p. 28 · Part 1",
+     "at first, feeling, opinion, event, late, extra, steal, awesome, shout, horrible"),
+    ("Страница 28 · Vocabulary", "vocabulary-p28-2", "p28-vocab-2", "Vocabulary — p. 28 · Part 2",
+     "match, strategy, memorise, memory, label, stick, record, repeat, definition"),
 ]
 
 def add_back(page):

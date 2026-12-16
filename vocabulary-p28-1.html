@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Academy Stars 5 — Vocabulary (p. 28)</title>
+<title>Vocabulary p. 28 — Part 1</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -181,8 +181,8 @@ p.text { margin: 0 0 10px; line-height: 2.2; }
 <p class="wrap back" style="margin:18px auto 0;font-size:15px"><a href="index.html">← Academy Stars 5: все уроки</a></p>
 <header class="hero wrap">
   <p class="eyebrow">Academy Stars 5 · Vocabulary</p>
-  <h1>Academy Stars 5 — Vocabulary (p. 28)</h1>
-  <p class="sub">Слова со страницы 28 учебника Academy Stars 5. Карточки и пять тренировок, чтобы выучить их по-настоящему.</p>
+  <h1>Vocabulary p. 28 — Part 1</h1>
+  <p class="sub">Слова 1–10 со страницы 28 учебника Academy Stars 5. Карточки и много упражнений, чтобы затренировать каждое слово.</p>
 </header>
 
 <div class="bar">
@@ -208,12 +208,12 @@ p.text { margin: 0 0 10px; line-height: 2.2; }
 </main>
 
 <script>
-// TITLE: Academy Stars 5 — Vocabulary (p. 28)
+// TITLE: Vocabulary p. 28 — Part 1
 // EYEBROW: Academy Stars 5 · Vocabulary
-// SUB: Слова со страницы 28 учебника Academy Stars 5. Карточки и пять тренировок, чтобы выучить их по-настоящему.
+// SUB: Слова 1–10 со страницы 28 учебника Academy Stars 5. Карточки и много упражнений, чтобы затренировать каждое слово.
 // BOARD: Твои слова
 // LEAD: Каждый правильный ответ добавляет точку. Все точки зелёные — слово выучено. Красная рамка — повтори его.
-const META = { ls: "as5-p28-vocab" };
+const META = { ls: "as5-p28-vocab-1" };
 const P = [
   { id: "atfirst", phrase: "at first", opt: "at first", ru: "сначала, поначалу", en: "at the beginning, before something changes" },
   { id: "feeling", phrase: "feeling", opt: "feeling", ru: "чувство, ощущение", en: "something you feel inside, like happiness or fear" },
@@ -224,20 +224,24 @@ const P = [
   { id: "steal", phrase: "steal – stole – stolen", opt: "steal", ru: "красть, воровать", en: "to take something that is not yours", say: "steal, stole, stolen" },
   { id: "awesome", phrase: "awesome", opt: "awesome", ru: "классный, потрясающий", en: "really great; amazing" },
   { id: "shout", phrase: "shout – shouted", opt: "shout", ru: "кричать", en: "to say something very loudly", say: "shout, shouted" },
-  { id: "horrible", phrase: "horrible", opt: "horrible", ru: "ужасный", en: "very bad or unpleasant" },
-  { id: "match", phrase: "match", opt: "match", ru: "подходить, совпадать; матч", en: "to go well together; or a game between two teams" },
-  { id: "strategy", phrase: "strategy", opt: "strategy", ru: "стратегия, план", en: "a clever plan to reach a goal" },
-  { id: "memorise", phrase: "memorise – memorised", opt: "memorise", ru: "заучивать наизусть", en: "to learn something by heart", say: "memorise, memorised" },
-  { id: "memory", phrase: "memory", opt: "memory", ru: "память; воспоминание", en: "the ability to remember; or something you remember" },
-  { id: "label", phrase: "label – labelled", opt: "label", ru: "ярлык, наклейка; подписывать", en: "a small note on something that tells what it is", say: "label, labelled" },
-  { id: "stick", phrase: "stick – stuck – stuck", opt: "stick", ru: "приклеивать; палка", en: "to join with glue; or a thin piece of wood", say: "stick, stuck, stuck" },
-  { id: "record", phrase: "record – recorded", opt: "record", ru: "записывать (звук/видео)", en: "to save sound or video to listen or watch later", say: "record, recorded" },
-  { id: "repeat", phrase: "repeat – repeated", opt: "repeat", ru: "повторять", en: "to say or do something again", say: "repeat, repeated" },
-  { id: "definition", phrase: "definition", opt: "definition", ru: "определение", en: "words that explain the meaning of a word" }
+  { id: "horrible", phrase: "horrible", opt: "horrible", ru: "ужасный", en: "very bad or unpleasant" }
 ];
 const DRILLS = [
-  { type: "meaning", title: "Найди слово", short: "RU → EN", instr: "Прочитай слово по-русски и выбери, как оно будет по-английски." },
-  { type: "gaps", title: "Choose the word", short: "Choose", instr: "Выбери слово, которое подходит по смыслу.",
+  { type: "meaning", title: "Найди слово (RU → EN)", short: "RU → EN", instr: "Прочитай слово по-русски и выбери, как оно будет по-английски." },
+  { type: "mcq", title: "Что это по-русски? (EN → RU)", short: "EN → RU", instr: "Прочитай английское слово и выбери перевод.",
+    items: [
+      { id: "atfirst", q: "at first", o: ["сначала, поначалу", "в конце концов", "внезапно", "навсегда"] },
+      { id: "feeling", q: "feeling", o: ["чувство, ощущение", "мнение", "событие", "память"] },
+      { id: "opinion", q: "opinion", o: ["мнение", "чувство", "определение", "стратегия"] },
+      { id: "event", q: "event", o: ["событие", "чувство", "наклейка", "палка"] },
+      { id: "late", q: "(be) late", o: ["опаздывать; поздний", "рано; ранний", "быстрый", "тихий"] },
+      { id: "extra", q: "extra", o: ["дополнительный, лишний", "главный", "первый", "последний"] },
+      { id: "steal", q: "steal", o: ["красть, воровать", "дарить", "покупать", "находить"] },
+      { id: "awesome", q: "awesome", o: ["классный, потрясающий", "ужасный", "скучный", "обычный"] },
+      { id: "shout", q: "shout", o: ["кричать", "шептать", "молчать", "петь"] },
+      { id: "horrible", q: "horrible", o: ["ужасный", "прекрасный", "смешной", "тёплый"] }
+    ] },
+  { type: "gaps", title: "Choose the word ①", short: "Choose ①", instr: "Выбери слово, которое подходит по смыслу.",
     items: [
       { id: "atfirst", t: "{{*At first|At last|At once}} I didn't like the game, but then it was fun." },
       { id: "feeling", t: "I had a strange {{*feeling|feeding|filling}} that something was wrong." },
@@ -248,58 +252,57 @@ const DRILLS = [
       { id: "steal", t: "A thief tried to {{*steal|steel|still}} her bike." },
       { id: "awesome", t: "The concert was absolutely {{*awesome|awful|asleep}}!" },
       { id: "shout", t: "Please don't {{*shout|shut|short}} — I can hear you." },
-      { id: "horrible", t: "The weather was {{*horrible|lovely|funny}} — cold and rainy." },
-      { id: "match", t: "These socks don't {{*match|march|munch}} — one is red, one is blue." },
-      { id: "strategy", t: "We need a good {{*strategy|straight|strict}} to win the game." },
-      { id: "memorise", t: "I have to {{*memorise|memory|mystery}} ten new words tonight." },
-      { id: "memory", t: "She has a great {{*memory|memorise|mystery}} and never forgets names." },
-      { id: "label", t: "Write your name on the {{*label|table|level}} on your bag." },
-      { id: "stick", t: "Use some glue to {{*stick|stack|sock}} the picture in your book." },
-      { id: "record", t: "Press the button to {{*record|recorder|remind}} the song." },
-      { id: "repeat", t: "Can you {{*repeat|retreat|report}} the question, please?" },
-      { id: "definition", t: "Look in the dictionary for the {{*definition|decision|direction}} of the word." }
+      { id: "horrible", t: "The weather was {{*horrible|lovely|funny}} — cold and rainy." }
+    ] },
+  { type: "gaps", title: "Choose the word ②", short: "Choose ②", instr: "Ещё предложения. Выбери правильное слово или форму.",
+    items: [
+      { id: "atfirst", t: "{{*At first|Finally|Always}} it was hard, but now it's easy." },
+      { id: "feeling", t: "I love the {{*feeling|feather|ceiling}} of warm sand on my feet." },
+      { id: "opinion", t: "Everyone has a different {{*opinion|onion|engine}} about the film." },
+      { id: "event", t: "Her birthday party was the best {{*event|effort|elephant}} of the year." },
+      { id: "late", t: "Don't be {{*late|lazy|loud}} again!" },
+      { id: "extra", t: "There are two {{*extra|empty|early}} chairs for your friends." },
+      { id: "steal", t: "Someone {{*stole|steal|stolen}} my umbrella yesterday." },
+      { id: "awesome", t: "You won the race? That's {{*awesome|awkward|around}}!" },
+      { id: "shout", t: "The fans {{*shouted|shout|shouting}} when the team scored." },
+      { id: "horrible", t: "What a {{*horrible|horse|hobby}} smell!" }
     ] },
   { type: "gaps", title: "Write the word", short: "Write it", instr: "Напиши нужное слово из рамки.",
-    bank: ["opinion", "feeling", "event", "extra", "steal", "awesome", "horrible", "strategy", "memorise", "memory", "label", "stick", "record", "repeat", "definition"],
+    bank: ["at first", "feeling", "opinion", "event", "late", "extra", "steal", "awesome", "shout", "horrible"],
     items: [
-      { id: "opinion", t: "In my [[opinion]], the film was boring." },
-      { id: "feeling", t: "I have a good [[feeling]] about the test." },
-      { id: "event", t: "The school concert is a big [[event]]." },
-      { id: "extra", t: "Can I have an [[extra]] pencil, please?" },
-      { id: "steal", t: "It is wrong to [[steal]] other people's things." },
-      { id: "awesome", t: "That's an [[awesome]] idea!" },
-      { id: "horrible", t: "The soup tasted [[horrible]]." },
-      { id: "strategy", t: "Our [[strategy]] is to practise every day." },
-      { id: "memorise", t: "I need to [[memorise]] this poem." },
-      { id: "memory", t: "He has an amazing [[memory]]." },
-      { id: "label", t: "Put a [[label]] on the box." },
-      { id: "stick", t: "I'll [[stick]] the stamp on the letter." },
-      { id: "record", t: "Let's [[record]] our voices." },
-      { id: "repeat", t: "Please [[repeat]] after me." },
-      { id: "definition", t: "What's the [[definition]] of this word?" }
+      { id: "atfirst", t: "[[at first]] I was shy, but then I made friends." },
+      { id: "feeling", t: "I have a happy [[feeling]] today." },
+      { id: "opinion", t: "In my [[opinion]], dogs are great pets." },
+      { id: "event", t: "The concert was a big [[event]]." },
+      { id: "late", t: "Don't be [[late]] for the lesson." },
+      { id: "extra", t: "Can I have an [[extra]] cookie?" },
+      { id: "steal", t: "It is bad to [[steal]]." },
+      { id: "awesome", t: "This game is [[awesome]]!" },
+      { id: "shout", t: "Please don't [[shout]] in class." },
+      { id: "horrible", t: "The soup tastes [[horrible]]." }
     ] },
   { type: "tf", title: "Right or wrong?", short: "Right or wrong", instr: "Предложение верное или с ошибкой?",
     items: [
       { id: "steal", t: "A thief steals things that are not his.", ok: true },
       { id: "steal", t: "Yesterday someone steal my bike.", ok: false, fix: "Yesterday someone stole my bike." },
-      { id: "memorise", t: "I memorised all the new words last night.", ok: true },
-      { id: "opinion", t: "In my opinion, it is a really good film.", ok: true },
-      { id: "late", t: "Come on, we are late for the bus!", ok: true },
-      { id: "stick", t: "I sticked the photo in my album.", ok: false, fix: "I stuck the photo in my album." },
-      { id: "memory", t: "An elephant has a very bad memory and forgets everything.", ok: false, fix: "An elephant has a very good memory." },
-      { id: "repeat", t: "Can you repeat that, please?", ok: true },
-      { id: "shout", t: "Please don't shout at me.", ok: true },
-      { id: "definition", t: "A definition tells you what a word means.", ok: true }
+      { id: "late", t: "We are late, so we must hurry.", ok: true },
+      { id: "awesome", t: "An awesome film is a really great film.", ok: true },
+      { id: "shout", t: "When you shout, you speak very quietly.", ok: false, fix: "When you shout, you speak very loudly." },
+      { id: "horrible", t: "A horrible day is a wonderful, happy day.", ok: false, fix: "A horrible day is a very bad day." },
+      { id: "opinion", t: "In my opinion, it is a good idea.", ok: true },
+      { id: "feeling", t: "A feeling is something you feel inside.", ok: true },
+      { id: "extra", t: "I did some extra exercises to practise more.", ok: true },
+      { id: "atfirst", t: "At first means at the very end.", ok: false, fix: "At first means at the beginning." }
     ] },
   { type: "order", title: "Собери предложение", short: "Collect", instr: "Нажимай на слова по порядку и собери предложение по-английски.",
     items: [
       { id: "opinion", q: "По-моему, это хорошая идея.", s: "In my opinion it is a good idea." },
       { id: "late", q: "Мы опаздываем на урок.", s: "We are late for the lesson." },
-      { id: "memorise", q: "Мне нужно выучить эти слова.", s: "I need to memorise these words." },
       { id: "steal", q: "Кто-то украл мой телефон.", s: "Someone stole my phone." },
-      { id: "repeat", q: "Повтори вопрос, пожалуйста.", s: "Please repeat the question." },
-      { id: "definition", q: "Какое определение у этого слова?", s: "What is the definition of this word?" },
-      { id: "awesome", q: "Это потрясающая идея!", s: "This is an awesome idea!" }
+      { id: "awesome", q: "Это потрясающая идея!", s: "This is an awesome idea!" },
+      { id: "feeling", q: "У меня хорошее предчувствие.", s: "I have a good feeling." },
+      { id: "shout", q: "Пожалуйста, не кричи на меня.", s: "Please do not shout at me." },
+      { id: "horrible", q: "Погода была ужасная.", s: "The weather was horrible." }
     ] }
 ];
 
